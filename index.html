@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<style>
+:root {
+  
+  color-scheme: light dark;
+
+  --light-bg: aliceblue;
+  --light-color: darkslateblue;
+  --light-code: lightseagreen;
+
+  --dark-bg: darkslateblue;
+  --dark-color: aliceblue;
+  --dark-code: darkcyan;
+}
+* {
+  background-color: light-dark(var(--light-bg), var(--dark-bg));
+  color: light-dark(var(--light-color), var(--dark-color));
+}
+code {
+  color: light-dark(var(--light-code), var(--dark-code));
+}
+</style>
+
+<head>
+    <title>遊戯王ジェネシス用のテストサイト</title> 
+</head>
+    <body>
+        <header>
+            <section class="light">
+                <h1>ポイント制！？</h1>
+                <p>遊戯王ジェネシスのためにナッシュを救わねばなるまい</p>
+            </section>
+        </header>
+
+    <main>
+        <section class="dark">
+            <h2>ドォワアァァァァァァ！</h2>
+            <p>こちらのサイトはYajirobeiが作成しております。<br>
+            © 2026 Yajirobei
+            </p>
+        <!--念のためですがこちらのhtmlファイルは
+        Yajirobei個人が研究、勉強のために制作いたしました。-->
+        </section>
+    </main>
+</body>
+</html>

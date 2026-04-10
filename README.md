@@ -1,0 +1,2 @@
+# こちらtest_cloudflare_pageのmainはcloudflare pageでデプロイするためのリポジトリです。
+# Yajirobei個人が研究、勉強のために制作いたしました。
