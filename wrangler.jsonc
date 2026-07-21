@@ -1,6 +1,6 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
-    "name": "dolbe-saves-thenash-next",
+    "name": "dolbesavesthenash",
     "compatibility_date": "2026-07-21",
     "observability": {
       "enabled": true
